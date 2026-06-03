@@ -1,29 +1,42 @@
 {
-  "expo": {
-    "name": "julyeok",
-    "slug": "julyeok",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "expo": {
+        "name": "주력",
+        "slug": "julyeok",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "light",
+        "newArchEnabled": true,
+        "plugins": [
+            [
+                "expo-splash-screen",
+                {
+                    "backgroundColor": "#F9E8EE",
+                    "image": "./assets/splash-icon.png",
+                    "imageWidth": 220
+                }
+            ]
+        ],
+        "ios": {
+            "supportsTablet": true
+        },
+        "android": {
+            "package": "com.mkproject.julyeok",
+            "permissions": ["android.permission.SCHEDULE_EXACT_ALARM"],
+            "icon": "./assets/icon.png",
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#F9E8EE"
+            },
+            "edgeToEdgeEnabled": true
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "extra": {
+            "eas": {
+                "projectId": "0649c291-e907-4e06-adeb-569babfb4f46"
+            }
+        }
     }
-  }
 }
